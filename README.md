@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Chandima%20Bandara&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Code%20%C2%B7%20Data%20%C2%B7%20Intelligent%20Systems&descSize=18&descAlignY=58" width="100%" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Undergraduate+IT+Engineer+%40+SLIIT;Full-Stack+Developer;AI+%2F+ML+Engineer;RAG+%26+LLM+Pipeline+Builder;Always+shipping+something+new" alt="Typing SVG" />
@@ -111,18 +107,6 @@ Hugging Face · Gradio · Git · Postman
 
 ---
 
-## How I work
-
-```mermaid
-flowchart LR
-    A[Problem] --> B[Data & EDA]
-    B --> C[Model / Pipeline]
-    C --> D[Evaluate honestly]
-    D --> E[Build the interface]
-    E --> F[Deploy]
-    F -.feedback.-> A
-```
-
 ---
 
 ## Currently
@@ -167,7 +151,7 @@ Open to **internships**, **collaborations**, and **entry-level Software / AI Eng
 
 <i>Build with purpose. Code with clarity. Learn without limits.</i>
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYXU5Y2NpOXRkbG5kenJkd2N6amJwMmJ3dzl0eXAzM2o4anpyY2JwYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/gutZ5Pm6Xl62eIf5RZ/giphy.gif" width="480">
+<img src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" width="480" alt="Programmer coding animation">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="footer" />
 
